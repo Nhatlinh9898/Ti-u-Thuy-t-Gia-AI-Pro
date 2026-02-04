@@ -1,0 +1,48 @@
+import React from 'react';
+import { 
+  Book, 
+  FileText, 
+  Folder, 
+  FolderOpen, 
+  ChevronRight, 
+  ChevronDown, 
+  Plus, 
+  Trash2, 
+  Edit3, 
+  Sparkles, 
+  Save, 
+  Download,
+  MoreHorizontal,
+  Wand2,
+  Feather,
+  Layout,
+  Type,
+  FileOutput,
+  Play,
+  Pause,
+  RefreshCw
+} from 'lucide-react';
+
+export const Icons = {
+  Book, 
+  FileText, 
+  Folder, 
+  FolderOpen, 
+  ChevronRight, 
+  ChevronDown, 
+  Plus, 
+  Trash2, 
+  Edit3, 
+  Sparkles, 
+  Save, 
+  Download,
+  MoreHorizontal,
+  Wand2,
+  Feather,
+  Layout,
+  Type,
+  FileOutput,
+  Play,
+  Pause,
+  RefreshCw
+};
